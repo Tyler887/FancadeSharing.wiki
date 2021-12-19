@@ -1,0 +1,2 @@
+# FancadeSharing Wiki
+Welcome!
